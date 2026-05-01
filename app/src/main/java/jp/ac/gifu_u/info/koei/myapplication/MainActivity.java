@@ -13,4 +13,4 @@ public class MainActivity extends AppCompatActivity {
         setContentView(myView);
     }
 }
-//masterからmainに変更しました
+//masterからmainに変更した
